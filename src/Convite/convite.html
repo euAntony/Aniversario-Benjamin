@@ -1,184 +1,380 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Convite de 1 Aninho - Benjamin</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Quicksand:wght@500;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="../Convite/css/style.css">
-    <link rel="icon" href="../img/logo.png">
-</head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6d5f0">
+  <meta name="description" content="Convite especial para os 9 anos da Ailana!">
+  <title>9 anos da Ailana</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
 <body>
 
-    <!-- Fundo Animado com Nuvens Deslizantes e Estrelas -->
-    <div class="cloud-bg-container">
-        <div class="animated-cloud cloud-1"></div>
-        <div class="animated-cloud cloud-2"></div>
-        <div class="animated-cloud cloud-3"></div>
+  <div class="background-decor" aria-hidden="true">
+    <span class="cloud cloud-one"></span>
+    <span class="cloud cloud-two"></span>
+    <span class="cloud cloud-three"></span>
+    <span class="sparkle sparkle-one">✦</span>
+    <span class="sparkle sparkle-two">✧</span>
+    <span class="sparkle sparkle-three">✦</span>
+    <span class="sparkle sparkle-four">✧</span>
+    <span class="floating-heart heart-one">♥</span>
+    <span class="floating-heart heart-two">♥</span>
+  </div>
 
-        <!-- Estrelas Brilhantes -->
-        <div class="sparkle-star" style="top: 15%; left: 10%;">✦</div>
-        <div class="sparkle-star" style="top: 25%; right: 12%; animation-delay: 1s;">✦</div>
-        <div class="sparkle-star" style="top: 65%; left: 8%; animation-delay: 2s;">✦</div>
-        <div class="sparkle-star" style="top: 80%; right: 15%; animation-delay: 0.5s;">✦</div>
+  <main class="card">
+
+    <div class="header-badge">✨ Você está convidado(a)! ✨</div>
+
+    <div class="intro-note">
+      Uma comemoração cheia de alegria está chegando!
     </div>
 
-    <!-- Card Principal do Convite -->
-    <div class="card">
-        <div class="header-badge">✨ Você está convidado! ✨</div>
+    <header class="name-container">
+      <p class="eyebrow">Vem comemorar comigo!</p>
+      <h1 class="name">Ailana</h1>
+      <div class="age-tag">🎀 9 anos 🎀</div>
+    </header>
 
-        <div class="bible-verse">
-            "Por este filho nós orávamos e o Senhor ouviu nossa oração."
-            <span>— 1 Samuel 1:27</span>
+    <section class="illustration-box" aria-label="Mensagem da festa">
+
+      <div class="party-art" aria-hidden="true">
+        <span class="art-star star-left">✦</span>
+        <span class="art-heart">♥</span>
+        <span class="art-star star-right">✧</span>
+      </div>
+
+      <h2 class="theme-title">Prepare-se para brilhar!</h2>
+
+      <p class="subtitle">
+        Vai ter muita diversão, alegria e momentos especiais.
+        Quero comemorar esse dia com você!
+      </p>
+
+    </section>
+
+    <!-- DETALHES DA FESTA -->
+
+    <section class="details-grid">
+
+      <div class="detail-card">
+        <div class="detail-icon">📅</div>
+        <div class="detail-text">
+          <h3>Data</h3>
+          <p>Sábado, 02 de janeiro de 2027</p>
+        </div>
+      </div>
+
+      <div class="detail-card">
+        <div class="detail-icon">⏰</div>
+        <div class="detail-text">
+          <h3>Horário</h3>
+          <p>19h30</p>
+        </div>
+      </div>
+
+      <div class="detail-card">
+        <div class="detail-icon">📍</div>
+        <div class="detail-text">
+          <h3>Local</h3>
+          <p>Rua Sebastião Sabino de Oliveira (Antiga E), nº 60, Bairro Vila Olímpica</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- CONTAGEM REGRESSIVA -->
+
+    <section class="countdown-section">
+
+      <div class="countdown-title" id="countdownTitle">
+        ⏳ Contagem regressiva para a festa
+      </div>
+
+      <div class="timer-grid" id="timerGrid">
+
+        <div class="timer-block">
+          <span class="timer-number" id="days">00</span>
+          <span class="timer-label">Dias</span>
         </div>
 
-        <div class="name-container">
-            <h1 class="name">Benjamin</h1>
-            <div class="age-tag">🎈 Meu 1º Aninho</div>
+        <div class="timer-block">
+          <span class="timer-number" id="hours">00</span>
+          <span class="timer-label">Horas</span>
         </div>
 
-        <div class="illustration-box">
-            <svg class="illustration-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                    d="M20 65 C15 65 10 60 10 52 C10 45 15 40 22 40 C25 30 35 22 48 22 C60 22 70 30 73 40 C80 40 85 45 85 52 C85 60 80 65 75 65 Z"
-                    fill="#93C5FD" opacity="0.4" />
-                <path
-                    d="M25 70 C20 70 15 65 15 58 C15 52 20 47 26 47 C29 38 38 30 50 30 C61 30 70 38 73 47 C79 47 84 52 84 58 C84 65 79 70 74 70 Z"
-                    fill="#ffffff" />
-                <circle cx="42" cy="52" r="2.5" fill="#1B4980" />
-                <circle cx="58" cy="52" r="2.5" fill="#1B4980" />
-                <path d="M47 57 Q50 60 53 57" stroke="#1B4980" stroke-width="2" stroke-linecap="round" fill="none" />
-                <circle cx="38" cy="55" r="3" fill="#FCA5A5" opacity="0.6" />
-                <circle cx="62" cy="55" r="3" fill="#FCA5A5" opacity="0.6" />
-                <polygon points="75,25 78,32 85,33 80,38 81,45 75,41 69,45 70,38 65,33 72,32" fill="#FBBF24" />
-            </svg>
-            <h2 class="theme-title">Jesus, meu melhor amigo</h2>
-            <p class="subtitle">Venha celebrar este dia tão especial e abençoado conosco!</p>
+        <div class="timer-block">
+          <span class="timer-number" id="minutes">00</span>
+          <span class="timer-label">Min</span>
         </div>
 
-        <div class="details-grid">
-            <div class="detail-card">
-                <div class="detail-icon">📅</div>
-                <div class="detail-text">
-                    <h4>Data</h4>
-                    <p>30 de Agosto de 2026</p>
-                </div>
-            </div>
-
-            <div class="detail-card">
-                <div class="detail-icon">⏰</div>
-                <div class="detail-text">
-                    <h4>Horário</h4>
-                    <p>13:00 Horas</p>
-                </div>
-            </div>
-
-            <div class="detail-card">
-                <div class="detail-icon">📍</div>
-                <div class="detail-text">
-                    <h4>Local</h4>
-                    <p>Salão Dream Space</p>
-                </div>
-            </div>
+        <div class="timer-block">
+          <span class="timer-number" id="seconds">00</span>
+          <span class="timer-label">Seg</span>
         </div>
 
-        <!-- Contagem Regressiva -->
-        <div class="countdown-title">⏳ Faltam para a festa:</div>
-        <div class="timer-grid">
-            <div class="timer-block">
-                <span class="timer-number" id="days">00</span>
-                <span class="timer-label">Dias</span>
-            </div>
-            <div class="timer-block">
-                <span class="timer-number" id="hours">00</span>
-                <span class="timer-label">Horas</span>
-            </div>
-            <div class="timer-block">
-                <span class="timer-number" id="minutes">00</span>
-                <span class="timer-label">Min</span>
-            </div>
-            <div class="timer-block">
-                <span class="timer-number" id="seconds">00</span>
-                <span class="timer-label">Seg</span>
-            </div>
-        </div>
+      </div>
+    </section>
 
-        <!-- Abas Expansíveis -->
-        <div class="expandable-section">
-            <button class="expand-header" onclick="toggleExpand('gifts')">
-                <span>🎁 Sugestão de Presente / Tamanho</span>
-                <span id="gifts-arrow">▼</span>
-            </button>
-            <div id="gifts" class="expand-content">
-                Sua presença é o nosso melhor presente! Mas caso deseje presentear o Benjamin:<br><br>
-                • <strong>Roupinha:</strong> Tamanho 1 ano / 12-18 meses<br>
-                • <strong>Calçado:</strong> Número 20 / 21<br>
-                • <strong>Brinquedos:</strong> Educativos / Lúdicos
-            </div>
-        </div>
+    <!-- SUGESTÃO DE PRESENTE -->
 
-        <div class="expandable-section">
-            <button class="expand-header" onclick="toggleExpand('info')">
-                <span>ℹ️ Informações Importantes</span>
-                <span id="info-arrow">▼</span>
-            </button>
-            <div id="info" class="expand-content">
-                • Favor confirmar a presença até o dia 10/08 para organizarmos tudo com muito carinho!<br>
-                • Como o espaço é limitado, pedimos a gentileza de não trazer acompanhantes ou convidados extras.<br>
-                • Proibido o uso de bebidas alcoólicas no local. <br><br>
+    <section class="expandable-section">
 
-                Agradecemos a compreensão e esperamos você para celebrar esse momento especial! 🎉</b>
-            </div>
-        </div>
+      <button
+        class="expand-header"
+        type="button"
+        aria-expanded="false"
+        aria-controls="gifts"
+        onclick="toggleExpand('gifts')">
 
-        <!-- Botões de Ação -->
-        <div class="action-buttons">
-            <button onclick="openModal()" class="btn btn-rsvp">
-                <span>✨ Confirmar Presença</span>
-            </button>
-            
-            <a href="#" target="_blank" class="btn btn-whatsapp">
-                <span>💬 Dúvidas / WhatsApp</span>
-            </a>
+        <span>🎁 Sugestão de presente</span>
+        <span class="expand-arrow" id="gifts-arrow">＋</span>
 
-            <a href="https://www.google.com/maps/search/?api=1&query=Sal%C3%A3o+Dream+Space" target="_blank" class="btn btn-location">
-                <span>🗺️ Ver Localização no Mapa</span>
-            </a>
-            <butt onclick="throwConfetti()" class="btn btn-confetti">
-                <span>🎉 Comemorar com Confetes!</span>
-            </butt  on>
-        </div>
+      </button>
 
-        <footer>
-            <p>Esperamos por você para celebrar a vida do Benjamin!</p>
-        </footer>
+      <div id="gifts" class="expand-content" hidden>
+
+        Sua presença já é um presente muito especial! 💗
+
+        <br><br>
+
+        Mas, caso queira me presentear:
+
+        <br>
+
+        • <strong>Roupa:</strong> tamanho 14
+
+        <br>
+
+        • <strong>Calçado:</strong> número 35
+
+      </div>
+
+    </section>
+
+    <!-- INFORMAÇÕES IMPORTANTES -->
+
+    <section class="expandable-section">
+
+      <button
+        class="expand-header"
+        type="button"
+        aria-expanded="false"
+        aria-controls="info"
+        onclick="toggleExpand('info')">
+
+        <span>ℹ️ Informações importantes</span>
+        <span class="expand-arrow" id="info-arrow">＋</span>
+
+      </button>
+
+      <div id="info" class="expand-content" hidden>
+
+        O endereço da comemoração já está disponível!
+        Consulte o botão de localização para encontrar o local. 💕
+
+        <br><br>
+
+        Reserve essa data para comemorar os 9 anos da Ailana!
+
+      </div>
+
+    </section>
+
+    <!-- BOTÕES DO CONVITE -->
+
+    <div class="action-buttons">
+
+      <button
+        id="rsvpButton"
+        class="btn btn-rsvp"
+        type="button">
+
+        💌 Confirmar presença
+
+      </button>
+
+      <a
+        id="whatsappButton"
+        class="btn btn-whatsapp"
+        href="#"
+        target="_blank"
+        rel="noopener"
+        hidden>
+
+        💬 Dúvidas / WhatsApp
+
+      </a>
+
+      <a
+        id="locationButton"
+        class="btn btn-location"
+        href="#"
+        target="_blank"
+        rel="noopener"
+        hidden>
+
+        🗺️ Ver localização no mapa
+
+      </a>
+
+      <button
+        type="button"
+        onclick="throwConfetti()"
+        class="btn btn-confetti">
+
+        🎉 Comemorar com confetes!
+
+      </button>
+
     </div>
 
-    <!-- Modal de Prazo Encerrado -->
-    <div id="rsvpModal" class="modal" onclick="closeModal()">
-        <div class="modal-content" onclick="closeModal()" style="cursor: pointer;">
-            <span class="close-btn" onclick="closeModal()">&times;</span>
-            <h2 style="margin-bottom: 15px; color: #1B4980;">Prazo Encerrado ⏳</h2>
-            <p style="font-size: 1rem; line-height: 1.6; color: #333; margin-bottom: 15px;">
-                O prazo para confirmação de presença no aniversário do Benjamin já se encerrou e a lista final foi
-                enviada ao evento.
-            </p>
-            <p style="font-size: 0.95rem; color: #1B4980; font-weight: bold; margin-bottom: 0;">
-                Agradecemos muito o carinho de todos! 🩵
-            </p>
-            <span style="display: block; margin-top: 20px; font-size: 0.8rem; color: #888;">
-                (Clique em qualquer lugar para fechar)
-            </span>
-        </div>
+    <footer>
+      <p>Estou esperando você para fazer parte dessa festa! 💖</p>
+    </footer>
+
+  </main>
+
+  <!-- POP-UP DE CONFIRMAÇÃO -->
+
+  <div
+    id="rsvpModal"
+    class="rsvp-modal"
+    aria-hidden="true">
+
+    <div
+      class="rsvp-modal-backdrop"
+      data-close-rsvp>
     </div>
 
-    <script src="../Convite/js/script.js"></script>
+    <section
+      class="rsvp-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="rsvpTitle">
+
+      <button
+        class="modal-close"
+        type="button"
+        aria-label="Fechar formulário"
+        data-close-rsvp>
+        ×
+      </button>
+
+      <div class="rsvp-modal-icon">💗</div>
+
+      <h2 id="rsvpTitle">
+        Confirme sua presença!
+      </h2>
+
+      <p class="rsvp-intro">
+        Preencha os dados abaixo para confirmar sua presença
+        no aniversário de 9 anos da Ailana.
+      </p>
+
+      <form id="rsvpForm">
+
+        <div class="form-field">
+
+          <label for="guestName">
+            Nome de quem está confirmando
+          </label>
+
+          <input
+            id="guestName"
+            name="nome"
+            type="text"
+            maxlength="120"
+            autocomplete="name"
+            placeholder="Digite seu nome completo"
+            required>
+
+        </div>
+
+        <div class="form-field-row">
+
+          <div class="form-field">
+
+            <label for="adultsCount">Adultos</label>
+
+            <input
+              id="adultsCount"
+              name="adultos"
+              type="number"
+              min="0"
+              max="20"
+              step="1"
+              value="1"
+              required>
+
+          </div>
+
+          <div class="form-field">
+
+            <label for="kidsCount">Crianças</label>
+
+            <input
+              id="kidsCount"
+              name="criancas"
+              type="number"
+              min="0"
+              max="20"
+              step="1"
+              value="0"
+              required>
+
+          </div>
+
+        </div>
+
+        <div class="form-field">
+
+          <label for="obs">
+            Observações <span>(opcional)</span>
+          </label>
+
+          <textarea
+            id="obs"
+            name="observacao"
+            rows="3"
+            maxlength="300"
+            placeholder="Alguma informação que precisamos saber?"></textarea>
+
+        </div>
+
+        <p
+          id="rsvpStatus"
+          class="rsvp-status"
+          role="status"
+          aria-live="polite">
+        </p>
+
+        <button
+          id="btnSubmitRSVP"
+          class="btn btn-rsvp rsvp-submit"
+          type="submit">
+
+          💌 Enviar confirmação
+
+        </button>
+
+      </form>
+
+      <p class="rsvp-privacy">
+        Sua confirmação será registrada na planilha e,
+        em seguida, o WhatsApp será aberto.
+      </p>
+
+    </section>
+
+  </div>
+
+  <script src="js/script.js"></script>
+
 </body>
-
 </html>
